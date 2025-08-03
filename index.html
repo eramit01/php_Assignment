@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amit Shop - Premium eCommerce Store</title>
+ <link rel="stylesheet" type="text/css" href="styles.css">
+    <!-- PureCSS Grid CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/grids-min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/grids-responsive-min.css">
+
+    <!-- WebAwesome (Font Awesome) CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo" aria-label="ShopCraft Logo">
+                <i class="fas fa-shopping-bag"></i> Amit Shop
+            </div>
+            <nav>
+                <button class="nav-toggle" aria-label="Toggle navigation menu" onclick="toggleMobileNav()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" onclick="closeMobileNav()" aria-label="Home page"><i class="fas fa-home"></i>
+                            Home</a></li>
+                    <li><a href="#products" onclick="closeMobileNav()" aria-label="Products page"><i
+                                class="fas fa-box"></i> Products</a></li>
+                    <li><a href="#contact" onclick="closeMobileNav()" aria-label="Contact page"><i
+                                class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to ShopCraft</h1>
+            <p>Discover Premium Products at Unbeatable Prices</p>
+            <a href="#products" class="cta-button" aria-label="Shop Now">
+                <i class="fas fa-shopping-cart"></i> Shop Now
+            </a>
+        </div>
+        <div class="carousel">
+            <div class="carousel-dot active" onclick="changeSlide(0)" aria-label="Slide 1"></div>
+            <div class="carousel-dot" onclick="changeSlide(1)" aria-label="Slide 2"></div>
+            <div class="carousel-dot" onclick="changeSlide(2)" aria-label="Slide 3"></div>
+        </div>
+    </section>
+
+    <!-- Product Grid Section -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="pure-g">
+                <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Premium Watch" class="product-image">
+                        <h3 class="product-title"><i class="fas fa-clock"></i> Premium Watch</h3>
+                        <p class="product-price">RS 299.99</p>
+                        <button class="add-to-cart" onclick="addToCart('Premium Watch')"
+                            aria-label="Add Premium Watch to cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Wireless Headphones" class="product-image">
+                        <h3 class="product-title"><i class="fas fa-headphones"></i> Wireless Headphones</h3>
+                        <p class="product-price">RS149.99</p>
+                        <button class="add-to-cart" onclick="addToCart('Wireless Headphones')"
+                            aria-label="Add Wireless Headphones to cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Designer Bag" class="product-image">
+                        <h3 class="product-title"><i class="fas fa-shopping-bag"></i> Designer Bag</h3>
+                        <p class="product-price">RS199.99</p>
+                        <button class="add-to-cart" onclick="addToCart('Designer Bag')"
+                            aria-label="Add Designer Bag to cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Running Shoes" class="product-image">
+                        <h3 class="product-title"><i class="fas fa-running"></i> Running Shoes</h3>
+                        <p class="product-price">RS129.99</p>
+                        <button class="add-to-cart" onclick="addToCart('Running Shoes')"
+                            aria-label="Add Running Shoes to cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Bluetooth Speaker" class="product-image">
+                        <h3 class="product-title"><i class="fas fa-volume-up"></i> Bluetooth Speaker</h3>
+                        <p class="product-price">RS89.99</p>
+                        <button class="add-to-cart" onclick="addToCart('Bluetooth Speaker')"
+                            aria-label="Add Bluetooth Speaker to cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Smartphone" class="product-image">
+                        <h3 class="product-title"><i class="fas fa-mobile-alt"></i> Smartphone</h3>
+                        <p class="product-price">RS699.99</p>
+                        <button class="add-to-cart" onclick="addToCart('Smartphone')"
+                            aria-label="Add Smartphone to cart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="newsletter" id="contact">
+        <div class="container">
+            <h2><i class="fas fa-envelope-open"></i> Stay Updated</h2>
+            <p>Subscribe to our newsletter for exclusive deals and latest updates</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" class="newsletter-input" placeholder="Enter your email address" required
+                    aria-label="Email address for newsletter">
+                <button type="submit" class="newsletter-button" aria-label="Subscribe to newsletter">
+                    <i class="fas fa-paper-plane"></i> Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#" aria-label="About Us"><i class="fas fa-info-circle"></i> About Us</a>
+                <a href="#" aria-label="Privacy Policy"><i class="fas fa-shield-alt"></i> Privacy Policy</a>
+                <a href="#" aria-label="Terms of Service"><i class="fas fa-file-contract"></i> Terms of Service</a>
+                <a href="#" aria-label="Support"><i class="fas fa-headset"></i> Support</a>
+                <a href="#" aria-label="Shipping"><i class="fas fa-shipping-fast"></i> Shipping</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 All rights reserved. | Crafted with <i class="fas fa-heart" style="color: #ff6b6b;"></i>
+                    for amazing shopping experience</p>
+            </div>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>
